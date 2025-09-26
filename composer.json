@@ -1,5 +1,5 @@
 {
-    "name": "rsp/stripe-subscription-manager-rsp",
+    "name": "rahulpathak/stripe-subscription-manager-rsp",
     "description": "Laravel package for managing Stripe subscriptions using Laravel Cashier",
     "type": "library",
     "license": "MIT",
