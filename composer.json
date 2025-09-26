@@ -1,0 +1,25 @@
+{
+    "name": "rsp/stripe-subscription-manager-rsp",
+    "description": "Laravel package for managing Stripe subscriptions using Laravel Cashier",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Rsp\\StripeSubscriptionManager\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0",
+        "laravel/cashier": "^15.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rsp\\StripeSubscriptionManager\\Providers\\StripeSubscriptionManagerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
